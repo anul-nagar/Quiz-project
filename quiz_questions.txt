@@ -1,0 +1,320 @@
+
+CATEGORY: DSA
+Q: What is the time complexity of searching in a balanced Binary Search Tree?
+O1: O(1)
+O2: O(n)
+O3: O(log n)
+O4: O(n log n)
+A: O(log n)
+---
+CATEGORY: DSA
+Q: Which data structure uses LIFO (Last-In, First-Out) principle?
+O1: Queue
+O2: Stack
+O3: Tree
+O4: Linked List
+A: Stack
+---
+CATEGORY: DSA
+Q: In a max heap, where is the largest element located?
+O1: Leaf nodes
+O2: Root node
+O3: Middle node
+O4: Anywhere
+A: Root node
+---
+CATEGORY: DSA
+Q: What is the worst-case time complexity of Quick Sort?
+O1: O(n log n)
+O2: O(n^2)
+O3: O(n)
+O4: O(1)
+A: O(n^2)
+---
+CATEGORY: DSA
+Q: Which traversal visits the root node last in a binary tree?
+O1: Inorder
+O2: Preorder
+O3: Postorder
+O4: Level-order
+A: Postorder
+---
+CATEGORY: DSA
+Q: What is Dijkstra's algorithm used for?
+O1: Minimum spanning tree
+O2: Shortest path
+O3: Max flow
+O4: Sorting
+A: Shortest path
+---
+CATEGORY: DSA
+Q: What is the space complexity for an adjacency matrix representation of a graph with V vertices and E edges?
+O1: O(V+E)
+O2: O(V^2)
+O3: O(E^2)
+O4: O(V)
+A: O(V^2)
+---
+CATEGORY: DSA
+Q: A queue implemented using an array is known as a...?
+O1: Priority Queue
+O2: Circular Queue
+O3: Deque
+O4: List
+A: Circular Queue
+---
+CATEGORY: DBMS
+Q: What does SQL stand for?
+O1: Structured Query Language
+O2: Standard Question Language
+O3: Simple Query Logic
+O4: Sequential Query Line
+A: Structured Query Language
+---
+CATEGORY: DBMS
+Q: Which command is used to remove a table from the database?
+O1: DELETE
+O2: REMOVE
+O3: DROP TABLE
+O4: TRUNCATE
+A: DROP TABLE
+---
+CATEGORY: DBMS
+Q: What is a primary key?
+O1: A key that uniquely identifies a row in a table
+O2: A key used for indexing
+O3: A key that links two tables
+O4: A key that can be null
+A: A key that uniquely identifies a row in a table
+---
+CATEGORY: DBMS
+Q: The property that guarantees that either all database operations are executed or none are, is called:
+O1: Isolation
+O2: Durability
+O3: Atomicity
+O4: Consistency
+A: Atomicity
+---
+CATEGORY: DBMS
+Q: What is normalization in DBMS?
+O1: Increasing redundancy
+O2: Minimizing data redundancy
+O3: Making queries faster
+O4: Adding more data
+A: Minimizing data redundancy
+---
+CATEGORY: DBMS
+Q: Which join returns only the matching rows from both tables?
+O1: Left Join
+O2: Right Join
+O3: Full Join
+O4: Inner Join
+A: Inner Join
+---
+CATEGORY: DBMS
+Q: A foreign key is a primary key of another table, which is used to establish a relationship.
+O1: True
+O2: False
+O3: Partially True
+O4: Depends on the implementation
+A: True
+---
+CATEGORY: DBMS
+Q: What is the full form of ACID properties in DBMS?
+O1: Access, Control, Index, Data
+O2: Atomicity, Consistency, Isolation, Durability
+O3: Array, Collection, Integrity, Data
+O4: All of the above
+A: Atomicity, Consistency, Isolation, Durability
+---
+CATEGORY: PYTHON
+Q: Which data type is immutable in Python?
+O1: List
+O2: Dictionary
+O3: Tuple
+O4: Set
+A: Tuple
+---
+CATEGORY: PYTHON
+Q: How do you start a block of code in Python?
+O1: Curly braces {}
+O2: Start/End keywords
+O3: Indentation
+O4: Parentheses ()
+A: Indentation
+---
+CATEGORY: PYTHON
+Q: Which of the following is not a standard built-in data type in Python?
+O1: List
+O2: Class
+O3: Dictionary
+O4: Set
+A: Class
+---
+CATEGORY: PYTHON
+Q: What is the purpose of the 'pass' statement?
+O1: To exit a loop
+O2: To skip the current iteration
+O3: A null operation (nothing happens)
+O4: To define a function
+A: A null operation (nothing happens)
+---
+CATEGORY: PYTHON
+Q: What is the result of '1' + '2' in Python?
+O1: 3
+O2: 12
+O3: Error
+O4: 1 2
+A: 12
+---
+CATEGORY: PYTHON
+Q: Which module is used for random number generation?
+O1: sys
+O2: os
+O3: math
+O4: random
+A: random
+---
+CATEGORY: PYTHON
+Q: What is a docstring?
+O1: A single-line comment
+O2: A multi-line comment for documentation
+O3: A special type of string
+O4: A code block
+A: A multi-line comment for documentation
+---
+CATEGORY: PYTHON
+Q: How is a Python class defined?
+O1: def class_name:
+O2: class class_name():
+O3: class class_name:
+O4: define class_name
+A: class class_name:
+---
+CATEGORY: OS
+Q: The core part of the operating system that manages all hardware interactions is called the...?
+O1: Shell
+O2: Kernel
+O3: API
+O4: Process Manager
+A: Kernel
+---
+CATEGORY: OS
+Q: What is the primary function of a scheduler in an operating system?
+O1: To allocate disk space
+O2: To manage user accounts
+O3: To determine which process runs at a certain point in time
+O4: To configure network settings
+A: To determine which process runs at a certain point in time
+---
+CATEGORY: OS
+Q: Which memory management technique involves moving a process entirely from main memory to disk to allow space for other processes?
+O1: Deadlock
+O2: Swapping
+O3: Paging
+O4: Caching
+A: Swapping
+---
+CATEGORY: OS
+Q: What is Context Switching?
+O1: Saving and restoring the state of a CPU so multiple processes can share a single CPU
+O2: Switching between different user applications
+O3: A method of disk scheduling
+O4: None of the above
+A: Saving and restoring the state of a CPU so multiple processes can share a single CPU
+---
+CATEGORY: OS
+Q: Which component of the operating system is responsible for managing secondary storage?
+O1: Memory Manager
+O2: Process Manager
+O3: File System Manager
+O4: Device Driver
+A: File System Manager
+---
+CATEGORY: OS
+Q: In which state is a process waiting for an event (like I/O completion) to occur?
+O1: Running
+O2: Ready
+O3: Terminated
+O4: Waiting
+A: Waiting
+---
+CATEGORY: OS
+Q: What is the problem that occurs when two or more processes are waiting indefinitely for an event that can only be caused by one of the waiting processes?
+O1: Starvation
+O2: Race Condition
+O3: Deadlock
+O4: Thrashing
+A: Deadlock
+---
+CATEGORY: OS
+Q: Which CPU scheduling algorithm gives a fixed time unit (quantum) to each process in a cyclic manner?
+O1: FCFS
+O2: SJF
+O3: Priority Scheduling
+O4: Round Robin
+A: Round Robin
+---
+CATEGORY: CN
+Q: Which layer in the OSI model is responsible for logical addressing (like IP addressing)?
+O1: Data Link Layer
+O2: Network Layer
+O3: Transport Layer
+O4: Application Layer
+A: Network Layer
+---
+CATEGORY: CN
+Q: What does HTTP stand for?
+O1: HyperText Transmission Protocol
+O2: HyperText Transfer Protocol
+O3: HyperTransfer Text Protocol
+O4: High-Tech Transfer Program
+A: HyperText Transfer Protocol
+---
+CATEGORY: CN
+Q: A device that connects two different networks and forwards data packets based on their IP addresses is called a...?
+O1: Hub
+O2: Switch
+O3: Router
+O4: Repeater
+A: Router
+---
+CATEGORY: CN
+Q: Which type of network covers an area the size of an average to large city?
+O1: LAN
+O2: MAN (Metropolitan Area Network)
+O3: WAN
+O4: PAN
+A: MAN (Metropolitan Area Network)
+---
+CATEGORY: CN
+Q: Which protocol is used by the **Transport Layer** to provide a reliable, connection-oriented service?
+O1: UDP
+O2: IP
+O3: ICMP
+O4: TCP
+A: TCP
+---
+CATEGORY: CN
+Q: Which term refers to the maximum rate at which data can be transferred over a network connection?
+O1: Latency
+O2: Throughput
+O3: Bandwidth
+O4: Jitter
+A: Bandwidth
+---
+CATEGORY: CN
+Q: In which network topology are all devices connected to a single central cable (backbone)?
+O1: Star
+O2: Ring
+O3: Bus
+O4: Mesh
+A: Bus
+---
+CATEGORY: CN
+Q: What is the purpose of a **firewall** in a computer network?
+O1: To speed up the internet
+O2: To protect against unauthorized access
+O3: To boost Wi-Fi signal
+O4: To manage internal CPU processes
+A: To protect against unauthorized access
